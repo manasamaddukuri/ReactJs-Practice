@@ -4,24 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./index.css" />
-    <title>My React Preparation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My React Preparation 🚀</title>
   </head>
   <body>
-    <div id="root"></div>
-    <h1>I'm is here</h1>
-    <!-- React & ReactDOM from CDN -->
-    <script
-      crossorigin="anonymous"
-      src="https://unpkg.com/react@18/umd/react.development.js"
-      defer
-    ></script>
-    <script
-      crossorigin="anonymous"
-      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
-      defer
-    ></script>
-
-    <!-- Your custom React code -->
-    <script src="./App.js" defer></script>
+    <div id="root" class="root">
+      <h1>Not Rendered</h1>
+    </div>
+    <script type="module" src="./src/App.js"></script>
   </body>
 </html>

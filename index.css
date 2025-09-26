@@ -1,3 +1,248 @@
-#heading {
-  color: red;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #282c34;
+  border: 1px solid burlywood;
+  height: 60px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.logo {
+  padding: 0;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-container img {
+  height: 40px;
+  width: auto;
+}
+
+.nav-items > ul {
+  display: flex;
+  list-style-type: none;
+}
+
+.nav-items > ul > li {
+  padding: 10px;
+  margin: 10px;
+  color: aliceblue;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nav-items > ul > li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+.brand-name {
+  color: #ff5722;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.search {
+  padding: 10px;
+}
+
+.res-card {
+  width: 220px;
+  background-color: #a27bcf7a;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.res-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #ff5722;
+  cursor: pointer;
+}
+
+.res-logo {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.res-card h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin: 8px 0 4px;
+  padding: 0 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.res-card h4 {
+  font-size: 12px;
+  color: #181818;
+  margin: 4px 0;
+  padding: 0 5px;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.res-card .rating {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: bold;
+  color: #08c518;
+  margin: 4px 0;
+  padding: 0 5px;
+}
+
+.res-card .rating::before {
+  content: "★";
+  margin-right: 4px;
+}
+
+.res-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.res-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.filter-btn {
+  margin: 5px;
+  cursor: pointer;
+}
+
+.controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 15px;
+  margin: 10px 0;
+  width: 40%;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.search-input {
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.search-input:focus {
+  border-color: #ff5722;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff5722;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #e64a19;
+  transform: translateY(-2px);
+}
+
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  padding: 16px;
+}
+
+.shimmer-card {
+  width: 200px;
+  background-color: #f3f3f3;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  animation: shimmer 1.5s infinite linear;
+}
+
+.shimmer-image {
+  width: 100%;
+  height: 120px;
+  background-color: #e0e0e0;
+  border-radius: 8px 8px 0 0;
+}
+
+.shimmer-title {
+  width: 80%;
+  height: 16px;
+  margin: 8px auto 0;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+.shimmer-info {
+  width: 60%;
+  height: 12px;
+  margin: 4px auto 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 200px 0;
+  }
+}
+
+.shimmer-card,
+.shimmer-image,
+.shimmer-title,
+.shimmer-info {
+  background: linear-gradient(90deg, #f3f3f3 0%, #ecebeb 50%, #f3f3f3 100%);
+  background-size: 200% 100%;
 }
